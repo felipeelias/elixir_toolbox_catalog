@@ -6,6 +6,7 @@ packages:
   - ex_llm
   - gemini_ex
   - hyper_llm
+  - llm_call
   - mistral
   - ollama
   - openai_ex
