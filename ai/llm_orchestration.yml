@@ -2,6 +2,7 @@
 name: LLM Orchestration & Structured Output
 description: Build LLM-powered apps with chains, agents, RAG, or structured output
 packages:
+  - agent_call
   - ash_ai
   - instructor
   - instructor_lite
@@ -9,3 +10,4 @@ packages:
   - langchain_mcp
   - nous
   - synaptic
+  - tool_call
